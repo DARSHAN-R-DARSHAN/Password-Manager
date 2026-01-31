@@ -1,9 +1,6 @@
 # Password Manager (Python CLI)
 
-A simple **command-line password manager** built using Python.  
-This project is made for **beginners** to practice Python fundamentals.
-
-> ⚠️ Note: This project is for learning purposes only. Do not use it for real passwords.
+A simple **command-line password manager** built using Python.
 
 ---
 
